@@ -4,7 +4,7 @@ const search = document.getElementById("search");
 /* LOADING STATE */
 container.innerHTML = "<p class='status'>Loading countries...</p>";
 
-fetch("http://localhost:5000/countries")
+fetch("https://country-app-5eou.onrender.com/countries")
   .then(res => {
     if (!res.ok) throw new Error("Server error");
     return res.json();
